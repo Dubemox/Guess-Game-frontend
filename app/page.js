@@ -7,7 +7,7 @@ export default function Home() {
   const [attempts, setAttempts] = useState(5);
 
   async function sendGuess() {
-    const res = await fetch("http://127.0.0.1:8000/guess", {
+    const res = await fetch("https://guess-game-backend-e9bt.onrender.com/guess", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
